@@ -104,8 +104,8 @@
 				</div>
 				<div class="col-md-8">
 					<h2>Hello Friend!</h2>
-					<p>I am a passionate techy 👨‍💻, always love equipping myself with relevant skills to help solve problems in communities 🤠 and corporate establishments 👔</p>
-					<p>I am experienced in Software developement, presenting specializing in using web technologies to deliver and upgrade solutions positively impacting business firms and communities. It will be an honor if you can contact 📲 for my services as a solution provider. Thanks and hope to hear from you ❤️</p>
+					<p>I am a techy 👨‍💻, always curious and love equipping myself with relevant skills to help solve problems in communities 🤠 and corporate establishments 👔</p>
+					<p>I am experienced in Software Engineering with a sprinkle of DevOps and AI, specializing in using web technologies to deliver and upgrade solutions, making my clients proud of my services. It will be an honor if you can contact 📲 for my services as your solutions expert. Thanks and hope to hear from you ❤️</p>
 					<p>
 						<ul class="fh5co-social-icons">
 							<li><a href="https://twitter.com/AlabiAniyikaye"><i class="icon-twitter2"></i></a></li>
@@ -132,12 +132,24 @@
 						<li class="timeline-heading text-center animate-box">
 							<div><h3>Work Experience</h3></div>
 						</li>
+						<li class="timeline-inverted animate-box">
+							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
+							<div class="timeline-panel">
+								<div class="timeline-heading">
+									<h3 class="timeline-title">Software Engineer</h3>
+									<span class="company">AppQuest Technologies - 2024 - Present</span>
+								</div>
+								<div class="timeline-body">
+									<p>Had my first experience dabbling into Fintech with a talented team to deliver the first indigenous Core Banking solution in Africa. That's not all, built and delivered a workflow/process management system alongside a document e-signature service, it was a memorable experience.</p>
+								</div>
+							</div>
+						</li>
 						<li class="animate-box timeline-unverted">
 							<div class="timeline-badge"><i class="icon-suitcase"></i></div>
 							<div class="timeline-panel">
 								<div class="timeline-heading">
-									<h3 class="timeline-title">Software Developer / Trainee</h3>
-									<span class="company">Sidmach Technologies - 2022 - Present</span>
+									<h3 class="timeline-title">Software Developer</h3>
+									<span class="company">Sidmach Technologies - 2022 - 2024</span>
 								</div>
 								<div class="timeline-body">
 									<p>Perform my daily duties to implement and deliver features in solutions. Participating in the delivery of a couple of edu-tech applications.</p>
@@ -635,7 +647,7 @@
 		<div class="container">
 			<div class="row">
 				<div class="col-md-12">
-					<p>&copy; 2022 Aniyikaye Alabi. All Rights Reserved. <br>Made with ❤️ by Aniyikaye and <a href="http://freehtml5.co" target="_blank">FreeHTML5.co</a></p>
+					<p>&copy; <span id="currentYear"></span> Aniyikaye Alabi. All Rights Reserved. <br>Made with ❤️ by Aniyikaye and <a href="http://freehtml5.co" target="_blank">FreeHTML5.co</a></p>
 				</div>
 			</div>
 		</div>
@@ -663,6 +675,11 @@
 	
 	<!-- Main -->
 	<script src="js/main.js"></script>
+
+	<!-- Dynamic Copyright Year -->
+	<script>
+		document.getElementById('currentYear').textContent = new Date().getFullYear();
+	</script>
 
 	</body>
 </html>
